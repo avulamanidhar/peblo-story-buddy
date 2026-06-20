@@ -248,8 +248,6 @@ All code was reviewed, tested, understood, and verified by the developer before 
 
 ## 👨‍💻 Developer
 
-## 👨‍💻 Developer
-
 **Name:** Avula Manidhar
 
 **Degree:** Bachelor of Technology (B.Tech)
